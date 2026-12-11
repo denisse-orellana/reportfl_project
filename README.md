@@ -19,7 +19,7 @@ This project is an end-to-end **analytics serving layer** designed to transform 
 
 Designed a lightweight, scalable containerized architecture on **Azure** to decouple storage, data processing, and presentation while keeping operational overhead low.
 
-<img src="./img/ARCH ALT 1.png" alt="ARCH_1" width="80%">
+![ARCH_1](./img/ARCH%20ALT%201.png)
 
 
 ### Key Architectural Decisions
