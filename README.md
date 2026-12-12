@@ -65,7 +65,7 @@ Designed a lightweight, scalable containerized architecture on **Azure** to deco
 <!-- Replace the lines below with your sanitized screenshots stored in an /assets folder -->
 * **[Distribution Dashboard]** *: Interactive bar charts showing performance tiers across key dimensions.*
 ![ARCH_1](./img/dimension-pre.png)
-* **[Synthesis]** *Course Synthesis & Automated Export: Sortable student-level table with one-click multi-sheet Excel download.*
+* **[Synthesis]** *Course & Automated Export: Sortable student-level table with one-click multi-sheet Excel download.*
 ![ARCH_1](./img/excel-sintesis.png)
 
 ---
