@@ -6,7 +6,7 @@
 
 This project is an end-to-end **analytics serving layer** designed to transform raw, externally generated assessment datasets into interactive KPI dashboards, segmented working groups, and automated multi-sheet Excel reports.
 
-* **The Challenge:** Stakeholders (Teachers and school leaders) needed to capture and process reading fluency audio and provide self-service access to course-level results across several schools, replacing manually distributed static reports.
+* **The Challenge:** Stakeholders (Teachers and school leaders) needed to capture, process reading fluency audio and provide self-service access to course-level results across several schools, replacing manually distributed static reports.
 * **The Solution:** Engineered a containerized, cloud-native reporting platform platform on **Microsoft Azure** with a **Python/FastAPI** data processing backend (Pandas over Excel datasets) and a **Next.js 15 / React 19** interactive frontend, with login through **Clerk**.
 * **Key Outcomes:**
   * Reduced report delivery and distribution times by **>50%**.
