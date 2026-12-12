@@ -37,7 +37,6 @@ Designed a lightweight, scalable containerized architecture on **Azure** to deco
 
 * **In-Memory Caching & Hot-Reload Ingestion:** A singleton service (`ExcelService`, Pandas) loads both Excel datasets once and serves every request from memory. An upload endpoint saves a new results file and reloads both datasets without restarting the container.
 * **Data Quality & Transformation Rules:**
-  * Distribution charts count only students with status "Evaluado"; non-evaluated students stay in the table with their metrics returned as `null`.
   * Null-safe response schemas (`Pydantic`) so missing names or metrics render as placeholders instead of breaking charts.
   * The application date is the **mode** of the course's evaluation dates, which absorbs inconsistent entries.
   * Expected levels come from the dataset when present, with a static fallback table otherwise.
@@ -59,17 +58,19 @@ Designed a lightweight, scalable containerized architecture on **Azure** to deco
 
 ---
 
-## 5. Visual Preview (Mock Data)
+## 5. Visual Preview 
 
 *To demonstrate the user experience without exposing confidential data, the screenshots below were generated locally using synthetic datasets.*
 
 <!-- Replace the lines below with your sanitized screenshots stored in an /assets folder -->
-* **[Placeholder]** *Distribution Dashboard: Interactive bar charts showing performance tiers across key dimensions.*
-* **[Placeholder]** *Course Synthesis & Automated Export: Sortable student-level table with one-click multi-sheet Excel download.*
+* **[Distribution Dashboard]** *: Interactive bar charts showing performance tiers across key dimensions.*
+![ARCH_1](./img/dimension-pre.png)
+* **[Synthesis]** *Course Synthesis & Automated Export: Sortable student-level table with one-click multi-sheet Excel download.*
+![ARCH_1](./img/excel-sintesis.png)
 
 ---
 
 ## 6. Future Roadmap (Scalability)
-* **Database Migration:** Move from Excel files to a managed relational database (**Azure Database for PostgreSQL**) to support more schools and historical trend analysis.
+* **Database Migration:** Move from Excel files to a managed relational database (**Azure Database for PostgreSQL**) to support historical trend analysis.
 * **Multi-Replica Cache Consistency:** Each backend instance caches its own data, so a reload affects only one replica. Options: TTL-based refresh or a shared cache such as **Azure Cache for Redis**.
 * **Security Hardening:** Require authentication on every data and resource endpoint, verify identity on the server, and validate resource-path inputs.
